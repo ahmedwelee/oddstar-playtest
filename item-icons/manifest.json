@@ -1,0 +1,2402 @@
+[
+  {
+    "id": "triple_shot",
+    "texture": "icon_triple",
+    "file": "triple_shot.png",
+    "object": "triplebarrel",
+    "material": "copper",
+    "detail": "spark"
+  },
+  {
+    "id": "ricochet_coil",
+    "texture": "icon_ricochet",
+    "file": "ricochet_coil.png",
+    "object": "coil",
+    "material": "violet",
+    "detail": "loop"
+  },
+  {
+    "id": "overload",
+    "texture": "icon_overload",
+    "file": "overload.png",
+    "object": "battery",
+    "material": "coral",
+    "detail": "crack"
+  },
+  {
+    "id": "homing",
+    "texture": "icon_homing",
+    "file": "homing.png",
+    "object": "eyeball",
+    "material": "ice",
+    "detail": "wings"
+  },
+  {
+    "id": "hungry_core",
+    "texture": "icon_core",
+    "file": "hungry_core.png",
+    "object": "mouth",
+    "material": "violet",
+    "detail": "teeth"
+  },
+  {
+    "id": "split_reactor",
+    "texture": "icon_split",
+    "file": "split_reactor.png",
+    "object": "reactor",
+    "material": "gold",
+    "detail": "split"
+  },
+  {
+    "id": "ember_tooth",
+    "texture": "item_ember_tooth",
+    "file": "ember_tooth.png",
+    "object": "tooth",
+    "material": "bone",
+    "detail": "flame"
+  },
+  {
+    "id": "needle_tunnel",
+    "texture": "item_needle_tunnel",
+    "file": "needle_tunnel.png",
+    "object": "pipe",
+    "material": "copper",
+    "detail": "needle"
+  },
+  {
+    "id": "scrap_buckler",
+    "texture": "item_scrap_buckler",
+    "file": "scrap_buckler.png",
+    "object": "buckler",
+    "material": "iron",
+    "detail": "patch"
+  },
+  {
+    "id": "slipstream_boots",
+    "texture": "item_slipstream_boots",
+    "file": "slipstream_boots.png",
+    "object": "boot",
+    "material": "ice",
+    "detail": "wings"
+  },
+  {
+    "id": "pulse_cinder",
+    "texture": "item_pulse_cinder",
+    "file": "pulse_cinder.png",
+    "object": "core",
+    "material": "copper",
+    "detail": "flame"
+  },
+  {
+    "id": "pocket_sun",
+    "texture": "item_pocket_sun",
+    "file": "pocket_sun.png",
+    "object": "sun",
+    "material": "gold",
+    "detail": "pouch"
+  },
+  {
+    "id": "salvage_token",
+    "texture": "item_salvage_token",
+    "file": "salvage_token.png",
+    "object": "token",
+    "material": "copper",
+    "detail": "gear"
+  },
+  {
+    "id": "living_hive",
+    "texture": "item_living_hive",
+    "file": "living_hive.png",
+    "object": "hive",
+    "material": "flesh",
+    "detail": "eye"
+  },
+  {
+    "id": "event_horizon",
+    "texture": "item_event_horizon",
+    "file": "event_horizon.png",
+    "object": "blackhole",
+    "material": "violet",
+    "detail": "ring"
+  },
+  {
+    "id": "rime_needle",
+    "texture": "item_rime_needle",
+    "file": "rime_needle.png",
+    "object": "needle",
+    "material": "silver",
+    "detail": "icicles"
+  },
+  {
+    "id": "heavy_marble",
+    "texture": "item_heavy_marble",
+    "file": "heavy_marble.png",
+    "object": "marble",
+    "material": "iron",
+    "detail": "chain"
+  },
+  {
+    "id": "reactive_plating",
+    "texture": "item_reactive_plating",
+    "file": "reactive_plating.png",
+    "object": "plate",
+    "material": "copper",
+    "detail": "lightning"
+  },
+  {
+    "id": "panic_thrusters",
+    "texture": "item_panic_thrusters",
+    "file": "panic_thrusters.png",
+    "object": "jetpack",
+    "material": "coral",
+    "detail": "sweat"
+  },
+  {
+    "id": "pulse_winter",
+    "texture": "item_pulse_winter",
+    "file": "pulse_winter.png",
+    "object": "core",
+    "material": "ice",
+    "detail": "icicles"
+  },
+  {
+    "id": "arc_wand",
+    "texture": "item_arc_wand",
+    "file": "arc_wand.png",
+    "object": "wand",
+    "material": "silver",
+    "detail": "lightning"
+  },
+  {
+    "id": "bounty_coin",
+    "texture": "item_bounty_coin",
+    "file": "bounty_coin.png",
+    "object": "coin",
+    "material": "gold",
+    "detail": "crosshair"
+  },
+  {
+    "id": "marble_heart",
+    "texture": "item_marble_heart",
+    "file": "marble_heart.png",
+    "object": "heart",
+    "material": "silver",
+    "detail": "crack"
+  },
+  {
+    "id": "supernova_testament",
+    "texture": "item_supernova_testament",
+    "file": "supernova_testament.png",
+    "object": "book",
+    "material": "gold",
+    "detail": "sun"
+  },
+  {
+    "id": "bile_cartridge",
+    "texture": "item_bile_cartridge",
+    "file": "bile_cartridge.png",
+    "object": "cartridge",
+    "material": "moss",
+    "detail": "drip"
+  },
+  {
+    "id": "quick_silver",
+    "texture": "item_quick_silver",
+    "file": "quick_silver.png",
+    "object": "bottle",
+    "material": "silver",
+    "detail": "wings"
+  },
+  {
+    "id": "pulse_mantle",
+    "texture": "item_pulse_mantle",
+    "file": "pulse_mantle.png",
+    "object": "cloak",
+    "material": "violet",
+    "detail": "ring"
+  },
+  {
+    "id": "pulse_skates",
+    "texture": "item_pulse_skates",
+    "file": "pulse_skates.png",
+    "object": "skate",
+    "material": "violet",
+    "detail": "ring"
+  },
+  {
+    "id": "pulse_venom",
+    "texture": "item_pulse_venom",
+    "file": "pulse_venom.png",
+    "object": "core",
+    "material": "moss",
+    "detail": "fangs"
+  },
+  {
+    "id": "siege_button",
+    "texture": "item_siege_button",
+    "file": "siege_button.png",
+    "object": "button",
+    "material": "coral",
+    "detail": "spikes"
+  },
+  {
+    "id": "scavenger_receipt",
+    "texture": "item_scavenger_receipt",
+    "file": "scavenger_receipt.png",
+    "object": "receipt",
+    "material": "parchment",
+    "detail": "pouch"
+  },
+  {
+    "id": "walking_shrine",
+    "texture": "item_walking_shrine",
+    "file": "walking_shrine.png",
+    "object": "shrine",
+    "material": "bone",
+    "detail": "feet"
+  },
+  {
+    "id": "last_astronaut",
+    "texture": "item_last_astronaut",
+    "file": "last_astronaut.png",
+    "object": "helmet",
+    "material": "bone",
+    "detail": "crack"
+  },
+  {
+    "id": "hunter_seal",
+    "texture": "item_hunter_seal",
+    "file": "hunter_seal.png",
+    "object": "seal",
+    "material": "leather",
+    "detail": "crosshair"
+  },
+  {
+    "id": "backtrack_lens",
+    "texture": "item_backtrack_lens",
+    "file": "backtrack_lens.png",
+    "object": "lens",
+    "material": "violet",
+    "detail": "return"
+  },
+  {
+    "id": "salvage_gauze",
+    "texture": "item_salvage_gauze",
+    "file": "salvage_gauze.png",
+    "object": "bandage",
+    "material": "parchment",
+    "detail": "patch"
+  },
+  {
+    "id": "scavenger_sprint",
+    "texture": "item_scavenger_sprint",
+    "file": "scavenger_sprint.png",
+    "object": "sneaker",
+    "material": "leather",
+    "detail": "pouch"
+  },
+  {
+    "id": "pulse_brand",
+    "texture": "item_pulse_brand",
+    "file": "pulse_brand.png",
+    "object": "brand",
+    "material": "violet",
+    "detail": "ring"
+  },
+  {
+    "id": "medkit",
+    "texture": "item_medkit",
+    "file": "medkit.png",
+    "object": "medkit",
+    "material": "bone",
+    "detail": "cross"
+  },
+  {
+    "id": "combat_receipt",
+    "texture": "item_combat_receipt",
+    "file": "combat_receipt.png",
+    "object": "receipt",
+    "material": "parchment",
+    "detail": "blade"
+  },
+  {
+    "id": "glass_locust",
+    "texture": "item_glass_locust",
+    "file": "glass_locust.png",
+    "object": "locust",
+    "material": "ice",
+    "detail": "shards"
+  },
+  {
+    "id": "mawbell_tongue",
+    "texture": "item_mawbell_tongue",
+    "file": "mawbell_tongue.png",
+    "object": "tongue",
+    "material": "flesh",
+    "detail": "bell"
+  },
+  {
+    "id": "cinder_hammer",
+    "texture": "item_cinder_hammer",
+    "file": "cinder_hammer.png",
+    "object": "hammer",
+    "material": "iron",
+    "detail": "embers"
+  },
+  {
+    "id": "running_ricochet",
+    "texture": "item_running_ricochet",
+    "file": "running_ricochet.png",
+    "object": "spring",
+    "material": "copper",
+    "detail": "feet"
+  },
+  {
+    "id": "bloodstop_knot",
+    "texture": "item_bloodstop_knot",
+    "file": "bloodstop_knot.png",
+    "object": "knot",
+    "material": "bone",
+    "detail": "blood"
+  },
+  {
+    "id": "recoil_step",
+    "texture": "item_recoil_step",
+    "file": "recoil_step.png",
+    "object": "boot",
+    "material": "iron",
+    "detail": "spring"
+  },
+  {
+    "id": "pulse_gravity",
+    "texture": "item_pulse_gravity",
+    "file": "pulse_gravity.png",
+    "object": "magnet",
+    "material": "violet",
+    "detail": "planet"
+  },
+  {
+    "id": "emergency_dome",
+    "texture": "item_emergency_dome",
+    "file": "emergency_dome.png",
+    "object": "dome",
+    "material": "ice",
+    "detail": "siren"
+  },
+  {
+    "id": "room_receipt",
+    "texture": "item_room_receipt",
+    "file": "room_receipt.png",
+    "object": "receipt",
+    "material": "parchment",
+    "detail": "door"
+  },
+  {
+    "id": "funeral_garden",
+    "texture": "item_funeral_garden",
+    "file": "funeral_garden.png",
+    "object": "flower",
+    "material": "iron",
+    "detail": "skull"
+  },
+  {
+    "id": "winter_sovereign",
+    "texture": "item_winter_sovereign",
+    "file": "winter_sovereign.png",
+    "object": "crown",
+    "material": "ice",
+    "detail": "icicles"
+  },
+  {
+    "id": "icebreaker",
+    "texture": "item_icebreaker",
+    "file": "icebreaker.png",
+    "object": "pickaxe",
+    "material": "ice",
+    "detail": "crack"
+  },
+  {
+    "id": "stillwater_lens",
+    "texture": "item_stillwater_lens",
+    "file": "stillwater_lens.png",
+    "object": "lens",
+    "material": "ice",
+    "detail": "drop"
+  },
+  {
+    "id": "last_shell",
+    "texture": "item_last_shell",
+    "file": "last_shell.png",
+    "object": "shell",
+    "material": "coral",
+    "detail": "crack"
+  },
+  {
+    "id": "still_launch",
+    "texture": "item_still_launch",
+    "file": "still_launch.png",
+    "object": "rocket",
+    "material": "silver",
+    "detail": "anchor"
+  },
+  {
+    "id": "pulse_repulsor",
+    "texture": "item_pulse_repulsor",
+    "file": "pulse_repulsor.png",
+    "object": "coil",
+    "material": "ice",
+    "detail": "arrow"
+  },
+  {
+    "id": "phase_watch",
+    "texture": "item_phase_watch",
+    "file": "phase_watch.png",
+    "object": "watch",
+    "material": "violet",
+    "detail": "ghost"
+  },
+  {
+    "id": "thrifty_capture",
+    "texture": "item_thrifty_capture",
+    "file": "thrifty_capture.png",
+    "object": "coupon",
+    "material": "parchment",
+    "detail": "magnet"
+  },
+  {
+    "id": "echo_nursery",
+    "texture": "item_echo_nursery",
+    "file": "echo_nursery.png",
+    "object": "nest",
+    "material": "violet",
+    "detail": "ghost"
+  },
+  {
+    "id": "plague_sovereign",
+    "texture": "item_plague_sovereign",
+    "file": "plague_sovereign.png",
+    "object": "crown",
+    "material": "moss",
+    "detail": "flies"
+  },
+  {
+    "id": "venom_tap",
+    "texture": "item_venom_tap",
+    "file": "venom_tap.png",
+    "object": "tap",
+    "material": "copper",
+    "detail": "venom"
+  },
+  {
+    "id": "panic_scatter",
+    "texture": "item_panic_scatter",
+    "file": "panic_scatter.png",
+    "object": "shotgun",
+    "material": "coral",
+    "detail": "sweat"
+  },
+  {
+    "id": "still_aegis",
+    "texture": "item_still_aegis",
+    "file": "still_aegis.png",
+    "object": "shield",
+    "material": "silver",
+    "detail": "anchor"
+  },
+  {
+    "id": "crowd_breaker",
+    "texture": "item_crowd_breaker",
+    "file": "crowd_breaker.png",
+    "object": "ram",
+    "material": "iron",
+    "detail": "crowd"
+  },
+  {
+    "id": "pulse_companion",
+    "texture": "item_pulse_companion",
+    "file": "pulse_companion.png",
+    "object": "drone",
+    "material": "violet",
+    "detail": "heart"
+  },
+  {
+    "id": "vacuum_flask",
+    "texture": "item_vacuum_flask",
+    "file": "vacuum_flask.png",
+    "object": "flask",
+    "material": "silver",
+    "detail": "vortex"
+  },
+  {
+    "id": "golden_critical",
+    "texture": "item_golden_critical",
+    "file": "golden_critical.png",
+    "object": "ingot",
+    "material": "gold",
+    "detail": "crosshair"
+  },
+  {
+    "id": "cinder_doppelganger",
+    "texture": "item_cinder_doppelganger",
+    "file": "cinder_doppelganger.png",
+    "object": "doll",
+    "material": "copper",
+    "detail": "flame"
+  },
+  {
+    "id": "ash_sovereign",
+    "texture": "item_ash_sovereign",
+    "file": "ash_sovereign.png",
+    "object": "crown",
+    "material": "iron",
+    "detail": "flame"
+  },
+  {
+    "id": "marked_sentence",
+    "texture": "item_marked_sentence",
+    "file": "marked_sentence.png",
+    "object": "scroll",
+    "material": "parchment",
+    "detail": "eye"
+  },
+  {
+    "id": "perfect_lance",
+    "texture": "item_perfect_lance",
+    "file": "perfect_lance.png",
+    "object": "lance",
+    "material": "bone",
+    "detail": "spark"
+  },
+  {
+    "id": "runner_ward",
+    "texture": "item_runner_ward",
+    "file": "runner_ward.png",
+    "object": "amulet",
+    "material": "ice",
+    "detail": "feet"
+  },
+  {
+    "id": "duel_footwork",
+    "texture": "item_duel_footwork",
+    "file": "duel_footwork.png",
+    "object": "shoe",
+    "material": "coral",
+    "detail": "duel"
+  },
+  {
+    "id": "pulse_sentry",
+    "texture": "item_pulse_sentry",
+    "file": "pulse_sentry.png",
+    "object": "turret",
+    "material": "violet",
+    "detail": "eye"
+  },
+  {
+    "id": "mirror_disk",
+    "texture": "item_mirror_disk",
+    "file": "mirror_disk.png",
+    "object": "disk",
+    "material": "silver",
+    "detail": "spark"
+  },
+  {
+    "id": "blast_salvage",
+    "texture": "item_blast_salvage",
+    "file": "blast_salvage.png",
+    "object": "scrap",
+    "material": "copper",
+    "detail": "fuse"
+  },
+  {
+    "id": "frozen_effigy",
+    "texture": "item_frozen_effigy",
+    "file": "frozen_effigy.png",
+    "object": "doll",
+    "material": "ice",
+    "detail": "icicles"
+  },
+  {
+    "id": "golden_singularity",
+    "texture": "item_golden_singularity",
+    "file": "golden_singularity.png",
+    "object": "blackhole",
+    "material": "gold",
+    "detail": "crown"
+  },
+  {
+    "id": "close_quarters",
+    "texture": "item_close_quarters",
+    "file": "close_quarters.png",
+    "object": "knuckles",
+    "material": "iron",
+    "detail": "spikes"
+  },
+  {
+    "id": "close_orbit",
+    "texture": "item_close_orbit",
+    "file": "close_orbit.png",
+    "object": "planet",
+    "material": "violet",
+    "detail": "ring"
+  },
+  {
+    "id": "perfect_shell",
+    "texture": "item_perfect_shell",
+    "file": "perfect_shell.png",
+    "object": "shell",
+    "material": "bone",
+    "detail": "halo"
+  },
+  {
+    "id": "boss_slalom",
+    "texture": "item_boss_slalom",
+    "file": "boss_slalom.png",
+    "object": "ski",
+    "material": "ice",
+    "detail": "horns"
+  },
+  {
+    "id": "pulse_mines",
+    "texture": "item_pulse_mines",
+    "file": "pulse_mines.png",
+    "object": "mine",
+    "material": "violet",
+    "detail": "ring"
+  },
+  {
+    "id": "gravity_hook",
+    "texture": "item_gravity_hook",
+    "file": "gravity_hook.png",
+    "object": "hook",
+    "material": "violet",
+    "detail": "planet"
+  },
+  {
+    "id": "drone_wage",
+    "texture": "item_drone_wage",
+    "file": "drone_wage.png",
+    "object": "coin",
+    "material": "silver",
+    "detail": "drone"
+  },
+  {
+    "id": "plague_brood",
+    "texture": "item_plague_brood",
+    "file": "plague_brood.png",
+    "object": "egg",
+    "material": "moss",
+    "detail": "flies"
+  },
+  {
+    "id": "paupers_heaven",
+    "texture": "item_paupers_heaven",
+    "file": "paupers_heaven.png",
+    "object": "gate",
+    "material": "parchment",
+    "detail": "wings"
+  },
+  {
+    "id": "long_fuse",
+    "texture": "item_long_fuse",
+    "file": "long_fuse.png",
+    "object": "bomb",
+    "material": "iron",
+    "detail": "fuse"
+  },
+  {
+    "id": "distant_seeker",
+    "texture": "item_distant_seeker",
+    "file": "distant_seeker.png",
+    "object": "telescope",
+    "material": "copper",
+    "detail": "star"
+  },
+  {
+    "id": "maw_insurance",
+    "texture": "item_maw_insurance",
+    "file": "maw_insurance.png",
+    "object": "contract",
+    "material": "parchment",
+    "detail": "teeth"
+  },
+  {
+    "id": "burning_trail",
+    "texture": "item_burning_trail",
+    "file": "burning_trail.png",
+    "object": "boot",
+    "material": "copper",
+    "detail": "flame"
+  },
+  {
+    "id": "pulse_halo",
+    "texture": "item_pulse_halo",
+    "file": "pulse_halo.png",
+    "object": "halo",
+    "material": "gold",
+    "detail": "lightning"
+  },
+  {
+    "id": "repulsion_horn",
+    "texture": "item_repulsion_horn",
+    "file": "repulsion_horn.png",
+    "object": "horn",
+    "material": "copper",
+    "detail": "arrow"
+  },
+  {
+    "id": "status_bounty",
+    "texture": "item_status_bounty",
+    "file": "status_bounty.png",
+    "object": "contract",
+    "material": "parchment",
+    "detail": "venom"
+  },
+  {
+    "id": "marked_moon",
+    "texture": "item_marked_moon",
+    "file": "marked_moon.png",
+    "object": "moon",
+    "material": "violet",
+    "detail": "eye"
+  },
+  {
+    "id": "broken_constellation",
+    "texture": "item_broken_constellation",
+    "file": "broken_constellation.png",
+    "object": "constellation",
+    "material": "ice",
+    "detail": "crack"
+  },
+  {
+    "id": "execution_bell",
+    "texture": "item_execution_bell",
+    "file": "execution_bell.png",
+    "object": "bell",
+    "material": "iron",
+    "detail": "blade"
+  },
+  {
+    "id": "boss_drill",
+    "texture": "item_boss_drill",
+    "file": "boss_drill.png",
+    "object": "drill",
+    "material": "iron",
+    "detail": "horns"
+  },
+  {
+    "id": "vacuum_veil",
+    "texture": "item_vacuum_veil",
+    "file": "vacuum_veil.png",
+    "object": "veil",
+    "material": "violet",
+    "detail": "vortex"
+  },
+  {
+    "id": "frost_footprints",
+    "texture": "item_frost_footprints",
+    "file": "frost_footprints.png",
+    "object": "footprint",
+    "material": "ice",
+    "detail": "snow"
+  },
+  {
+    "id": "capture_tithe",
+    "texture": "item_capture_tithe",
+    "file": "capture_tithe.png",
+    "object": "chalice",
+    "material": "gold",
+    "detail": "coin"
+  },
+  {
+    "id": "blink_boots",
+    "texture": "item_blink_boots",
+    "file": "blink_boots.png",
+    "object": "boot",
+    "material": "violet",
+    "detail": "eye"
+  },
+  {
+    "id": "risk_premium",
+    "texture": "item_risk_premium",
+    "file": "risk_premium.png",
+    "object": "dice",
+    "material": "coral",
+    "detail": "coins"
+  },
+  {
+    "id": "currency_heart",
+    "texture": "item_currency_heart",
+    "file": "currency_heart.png",
+    "object": "heart",
+    "material": "gold",
+    "detail": "coin"
+  },
+  {
+    "id": "unmaking_engine",
+    "texture": "item_unmaking_engine",
+    "file": "unmaking_engine.png",
+    "object": "engine",
+    "material": "violet",
+    "detail": "vortex"
+  },
+  {
+    "id": "ash_inheritance",
+    "texture": "item_ash_inheritance",
+    "file": "ash_inheritance.png",
+    "object": "urn",
+    "material": "bone",
+    "detail": "embers"
+  },
+  {
+    "id": "branded_guidance",
+    "texture": "item_branded_guidance",
+    "file": "branded_guidance.png",
+    "object": "compass",
+    "material": "copper",
+    "detail": "eye"
+  },
+  {
+    "id": "mirror_scar",
+    "texture": "item_mirror_scar",
+    "file": "mirror_scar.png",
+    "object": "mirror",
+    "material": "coral",
+    "detail": "stitch"
+  },
+  {
+    "id": "poison_wake",
+    "texture": "item_poison_wake",
+    "file": "poison_wake.png",
+    "object": "footprint",
+    "material": "moss",
+    "detail": "drip"
+  },
+  {
+    "id": "capture_medic",
+    "texture": "item_capture_medic",
+    "file": "capture_medic.png",
+    "object": "syringe",
+    "material": "bone",
+    "detail": "magnet"
+  },
+  {
+    "id": "racing_battery",
+    "texture": "item_racing_battery",
+    "file": "racing_battery.png",
+    "object": "battery",
+    "material": "olive",
+    "detail": "flag"
+  },
+  {
+    "id": "pristine_bonus",
+    "texture": "item_pristine_bonus",
+    "file": "pristine_bonus.png",
+    "object": "gift",
+    "material": "bone",
+    "detail": "coins"
+  },
+  {
+    "id": "blood_mint",
+    "texture": "item_blood_mint",
+    "file": "blood_mint.png",
+    "object": "mint",
+    "material": "coral",
+    "detail": "blood"
+  },
+  {
+    "id": "clock_eater",
+    "texture": "item_clock_eater",
+    "file": "clock_eater.png",
+    "object": "mouth",
+    "material": "iron",
+    "detail": "clock"
+  },
+  {
+    "id": "widow_fang",
+    "texture": "item_widow_fang",
+    "file": "widow_fang.png",
+    "object": "fang",
+    "material": "bone",
+    "detail": "web"
+  },
+  {
+    "id": "cinder_fork",
+    "texture": "item_cinder_fork",
+    "file": "cinder_fork.png",
+    "object": "fork",
+    "material": "copper",
+    "detail": "flame"
+  },
+  {
+    "id": "ice_poultice",
+    "texture": "item_ice_poultice",
+    "file": "ice_poultice.png",
+    "object": "poultice",
+    "material": "ice",
+    "detail": "snow"
+  },
+  {
+    "id": "orbit_runner",
+    "texture": "item_orbit_runner",
+    "file": "orbit_runner.png",
+    "object": "sneaker",
+    "material": "violet",
+    "detail": "orbit"
+  },
+  {
+    "id": "capture_ember",
+    "texture": "item_capture_ember",
+    "file": "capture_ember.png",
+    "object": "jar",
+    "material": "copper",
+    "detail": "flame"
+  },
+  {
+    "id": "siphon_battery",
+    "texture": "item_siphon_battery",
+    "file": "siphon_battery.png",
+    "object": "battery",
+    "material": "violet",
+    "detail": "ring"
+  },
+  {
+    "id": "first_blood_coin",
+    "texture": "item_first_blood_coin",
+    "file": "first_blood_coin.png",
+    "object": "token",
+    "material": "coral",
+    "detail": "drop"
+  },
+  {
+    "id": "mercury_veins",
+    "texture": "item_mercury_veins",
+    "file": "mercury_veins.png",
+    "object": "lungs",
+    "material": "silver",
+    "detail": "lightning"
+  },
+  {
+    "id": "immortal_debt",
+    "texture": "item_immortal_debt",
+    "file": "immortal_debt.png",
+    "object": "contract",
+    "material": "bone",
+    "detail": "chain"
+  },
+  {
+    "id": "winter_wake",
+    "texture": "item_winter_wake",
+    "file": "winter_wake.png",
+    "object": "coffin",
+    "material": "ice",
+    "detail": "snow"
+  },
+  {
+    "id": "frozen_mirror",
+    "texture": "item_frozen_mirror",
+    "file": "frozen_mirror.png",
+    "object": "mirror",
+    "material": "silver",
+    "detail": "icicles"
+  },
+  {
+    "id": "ember_bandage",
+    "texture": "item_ember_bandage",
+    "file": "ember_bandage.png",
+    "object": "bandage",
+    "material": "bone",
+    "detail": "embers"
+  },
+  {
+    "id": "magnetic_stride",
+    "texture": "item_magnetic_stride",
+    "file": "magnetic_stride.png",
+    "object": "boot",
+    "material": "iron",
+    "detail": "magnet"
+  },
+  {
+    "id": "capture_winter",
+    "texture": "item_capture_winter",
+    "file": "capture_winter.png",
+    "object": "jar",
+    "material": "ice",
+    "detail": "snow"
+  },
+  {
+    "id": "emergency_mint",
+    "texture": "item_emergency_mint",
+    "file": "emergency_mint.png",
+    "object": "mint",
+    "material": "gold",
+    "detail": "siren"
+  },
+  {
+    "id": "duel_purse",
+    "texture": "item_duel_purse",
+    "file": "duel_purse.png",
+    "object": "purse",
+    "material": "leather",
+    "detail": "duel"
+  },
+  {
+    "id": "hollow_crown",
+    "texture": "item_hollow_crown",
+    "file": "hollow_crown.png",
+    "object": "crown",
+    "material": "bone",
+    "detail": "hole"
+  },
+  {
+    "id": "mirror_universe",
+    "texture": "item_mirror_universe",
+    "file": "mirror_universe.png",
+    "object": "mirror",
+    "material": "violet",
+    "detail": "galaxy"
+  },
+  {
+    "id": "last_word",
+    "texture": "item_last_word",
+    "file": "last_word.png",
+    "object": "book",
+    "material": "leather",
+    "detail": "mouth"
+  },
+  {
+    "id": "toxic_bore",
+    "texture": "item_toxic_bore",
+    "file": "toxic_bore.png",
+    "object": "drill",
+    "material": "moss",
+    "detail": "drip"
+  },
+  {
+    "id": "antivenom_pledge",
+    "texture": "item_antivenom_pledge",
+    "file": "antivenom_pledge.png",
+    "object": "vial",
+    "material": "moss",
+    "detail": "ribbon"
+  },
+  {
+    "id": "repulsion_heels",
+    "texture": "item_repulsion_heels",
+    "file": "repulsion_heels.png",
+    "object": "heel",
+    "material": "violet",
+    "detail": "arrow"
+  },
+  {
+    "id": "capture_venom",
+    "texture": "item_capture_venom",
+    "file": "capture_venom.png",
+    "object": "jar",
+    "material": "moss",
+    "detail": "snake"
+  },
+  {
+    "id": "vampire_cup",
+    "texture": "item_vampire_cup",
+    "file": "vampire_cup.png",
+    "object": "chalice",
+    "material": "coral",
+    "detail": "fangs"
+  },
+  {
+    "id": "maw_purse",
+    "texture": "item_maw_purse",
+    "file": "maw_purse.png",
+    "object": "purse",
+    "material": "iron",
+    "detail": "teeth"
+  },
+  {
+    "id": "greedy_maw",
+    "texture": "item_greedy_maw",
+    "file": "greedy_maw.png",
+    "object": "mouth",
+    "material": "gold",
+    "detail": "coins"
+  },
+  {
+    "id": "star_shepherd",
+    "texture": "item_star_shepherd",
+    "file": "star_shepherd.png",
+    "object": "crook",
+    "material": "gold",
+    "detail": "star"
+  },
+  {
+    "id": "red_dividend",
+    "texture": "item_red_dividend",
+    "file": "red_dividend.png",
+    "object": "coin",
+    "material": "gold",
+    "detail": "blood"
+  },
+  {
+    "id": "wealth_fan",
+    "texture": "item_wealth_fan",
+    "file": "wealth_fan.png",
+    "object": "fan",
+    "material": "gold",
+    "detail": "coins"
+  },
+  {
+    "id": "marked_shelter",
+    "texture": "item_marked_shelter",
+    "file": "marked_shelter.png",
+    "object": "tent",
+    "material": "leather",
+    "detail": "eye"
+  },
+  {
+    "id": "blood_rush",
+    "texture": "item_blood_rush",
+    "file": "blood_rush.png",
+    "object": "heart",
+    "material": "coral",
+    "detail": "wings"
+  },
+  {
+    "id": "capture_arc",
+    "texture": "item_capture_arc",
+    "file": "capture_arc.png",
+    "object": "jar",
+    "material": "violet",
+    "detail": "lightning"
+  },
+  {
+    "id": "execution_lens",
+    "texture": "item_execution_lens",
+    "file": "execution_lens.png",
+    "object": "lens",
+    "material": "coral",
+    "detail": "blade"
+  },
+  {
+    "id": "marked_bounty",
+    "texture": "item_marked_bounty",
+    "file": "marked_bounty.png",
+    "object": "contract",
+    "material": "leather",
+    "detail": "eye"
+  },
+  {
+    "id": "stationary_hive",
+    "texture": "item_stationary_hive",
+    "file": "stationary_hive.png",
+    "object": "hive",
+    "material": "copper",
+    "detail": "anchor"
+  },
+  {
+    "id": "quiet_apocalypse",
+    "texture": "item_quiet_apocalypse",
+    "file": "quiet_apocalypse.png",
+    "object": "bell",
+    "material": "bone",
+    "detail": "sun"
+  },
+  {
+    "id": "cornered_star",
+    "texture": "item_cornered_star",
+    "file": "cornered_star.png",
+    "object": "star",
+    "material": "gold",
+    "detail": "cage"
+  },
+  {
+    "id": "penny_rearguard",
+    "texture": "item_penny_rearguard",
+    "file": "penny_rearguard.png",
+    "object": "shield",
+    "material": "copper",
+    "detail": "return"
+  },
+  {
+    "id": "crowd_shelter",
+    "texture": "item_crowd_shelter",
+    "file": "crowd_shelter.png",
+    "object": "tent",
+    "material": "olive",
+    "detail": "crowd"
+  },
+  {
+    "id": "pristine_glide",
+    "texture": "item_pristine_glide",
+    "file": "pristine_glide.png",
+    "object": "feather",
+    "material": "bone",
+    "detail": "halo"
+  },
+  {
+    "id": "capture_drone",
+    "texture": "item_capture_drone",
+    "file": "capture_drone.png",
+    "object": "cage",
+    "material": "silver",
+    "detail": "drone"
+  },
+  {
+    "id": "flame_wand",
+    "texture": "item_flame_wand",
+    "file": "flame_wand.png",
+    "object": "wand",
+    "material": "copper",
+    "detail": "flame"
+  },
+  {
+    "id": "cinder_salvage",
+    "texture": "item_cinder_salvage",
+    "file": "cinder_salvage.png",
+    "object": "scrap",
+    "material": "copper",
+    "detail": "embers"
+  },
+  {
+    "id": "running_nest",
+    "texture": "item_running_nest",
+    "file": "running_nest.png",
+    "object": "nest",
+    "material": "leather",
+    "detail": "feet"
+  },
+  {
+    "id": "crown_of_thorns",
+    "texture": "item_crown_of_thorns",
+    "file": "crown_of_thorns.png",
+    "object": "crown",
+    "material": "leather",
+    "detail": "thorns"
+  },
+  {
+    "id": "spite_engine",
+    "texture": "item_spite_engine",
+    "file": "spite_engine.png",
+    "object": "engine",
+    "material": "iron",
+    "detail": "eye"
+  },
+  {
+    "id": "opening_orbit",
+    "texture": "item_opening_orbit",
+    "file": "opening_orbit.png",
+    "object": "planet",
+    "material": "ice",
+    "detail": "flag"
+  },
+  {
+    "id": "lone_sanctuary",
+    "texture": "item_lone_sanctuary",
+    "file": "lone_sanctuary.png",
+    "object": "shrine",
+    "material": "bone",
+    "detail": "candle"
+  },
+  {
+    "id": "golden_dash",
+    "texture": "item_golden_dash",
+    "file": "golden_dash.png",
+    "object": "shoe",
+    "material": "gold",
+    "detail": "spark"
+  },
+  {
+    "id": "capture_mine",
+    "texture": "item_capture_mine",
+    "file": "capture_mine.png",
+    "object": "claw",
+    "material": "iron",
+    "detail": "bomb"
+  },
+  {
+    "id": "winter_wand",
+    "texture": "item_winter_wand",
+    "file": "winter_wand.png",
+    "object": "wand",
+    "material": "ice",
+    "detail": "snow"
+  },
+  {
+    "id": "frozen_assets",
+    "texture": "item_frozen_assets",
+    "file": "frozen_assets.png",
+    "object": "ingot",
+    "material": "ice",
+    "detail": "icicles"
+  },
+  {
+    "id": "reverse_conscience",
+    "texture": "item_reverse_conscience",
+    "file": "reverse_conscience.png",
+    "object": "brain",
+    "material": "flesh",
+    "detail": "return"
+  },
+  {
+    "id": "first_dawn",
+    "texture": "item_first_dawn",
+    "file": "first_dawn.png",
+    "object": "sunrise",
+    "material": "gold",
+    "detail": "wings"
+  },
+  {
+    "id": "grudge_spark",
+    "texture": "item_grudge_spark",
+    "file": "grudge_spark.png",
+    "object": "match",
+    "material": "coral",
+    "detail": "flame"
+  },
+  {
+    "id": "crowd_needle",
+    "texture": "item_crowd_needle",
+    "file": "crowd_needle.png",
+    "object": "needle",
+    "material": "iron",
+    "detail": "crowd"
+  },
+  {
+    "id": "thrift_armor",
+    "texture": "item_thrift_armor",
+    "file": "thrift_armor.png",
+    "object": "armor",
+    "material": "iron",
+    "detail": "patch"
+  },
+  {
+    "id": "beggars_flight",
+    "texture": "item_beggars_flight",
+    "file": "beggars_flight.png",
+    "object": "wing",
+    "material": "parchment",
+    "detail": "patch"
+  },
+  {
+    "id": "release_detonator",
+    "texture": "item_release_detonator",
+    "file": "release_detonator.png",
+    "object": "detonator",
+    "material": "coral",
+    "detail": "ring"
+  },
+  {
+    "id": "plague_wand",
+    "texture": "item_plague_wand",
+    "file": "plague_wand.png",
+    "object": "wand",
+    "material": "moss",
+    "detail": "flies"
+  },
+  {
+    "id": "venom_dividend",
+    "texture": "item_venom_dividend",
+    "file": "venom_dividend.png",
+    "object": "coin",
+    "material": "moss",
+    "detail": "snake"
+  },
+  {
+    "id": "cinder_choir",
+    "texture": "item_cinder_choir",
+    "file": "cinder_choir.png",
+    "object": "skull",
+    "material": "copper",
+    "detail": "flame"
+  },
+  {
+    "id": "black_orchard",
+    "texture": "item_black_orchard",
+    "file": "black_orchard.png",
+    "object": "tree",
+    "material": "iron",
+    "detail": "eyes"
+  },
+  {
+    "id": "blood_witness",
+    "texture": "item_blood_witness",
+    "file": "blood_witness.png",
+    "object": "eyeball",
+    "material": "bone",
+    "detail": "blood"
+  },
+  {
+    "id": "duel_comet",
+    "texture": "item_duel_comet",
+    "file": "duel_comet.png",
+    "object": "comet",
+    "material": "silver",
+    "detail": "duel"
+  },
+  {
+    "id": "gilded_barrier",
+    "texture": "item_gilded_barrier",
+    "file": "gilded_barrier.png",
+    "object": "gate",
+    "material": "gold",
+    "detail": "jewel"
+  },
+  {
+    "id": "opening_leap",
+    "texture": "item_opening_leap",
+    "file": "opening_leap.png",
+    "object": "spring",
+    "material": "olive",
+    "detail": "flag"
+  },
+  {
+    "id": "release_arc",
+    "texture": "item_release_arc",
+    "file": "release_arc.png",
+    "object": "tuningfork",
+    "material": "violet",
+    "detail": "lightning"
+  },
+  {
+    "id": "bounty_stamp",
+    "texture": "item_bounty_stamp",
+    "file": "bounty_stamp.png",
+    "object": "stamp",
+    "material": "leather",
+    "detail": "crosshair"
+  },
+  {
+    "id": "pocket_shelter",
+    "texture": "item_pocket_shelter",
+    "file": "pocket_shelter.png",
+    "object": "umbrella",
+    "material": "leather",
+    "detail": "pouch"
+  },
+  {
+    "id": "winter_choir",
+    "texture": "item_winter_choir",
+    "file": "winter_choir.png",
+    "object": "skull",
+    "material": "ice",
+    "detail": "snow"
+  },
+  {
+    "id": "final_witness",
+    "texture": "item_final_witness",
+    "file": "final_witness.png",
+    "object": "eyeball",
+    "material": "gold",
+    "detail": "halo"
+  },
+  {
+    "id": "walking_furnace",
+    "texture": "item_walking_furnace",
+    "file": "walking_furnace.png",
+    "object": "furnace",
+    "material": "copper",
+    "detail": "feet"
+  },
+  {
+    "id": "reverse_prism",
+    "texture": "item_reverse_prism",
+    "file": "reverse_prism.png",
+    "object": "prism",
+    "material": "violet",
+    "detail": "return"
+  },
+  {
+    "id": "opening_screen",
+    "texture": "item_opening_screen",
+    "file": "opening_screen.png",
+    "object": "screen",
+    "material": "ice",
+    "detail": "flag"
+  },
+  {
+    "id": "rear_escape",
+    "texture": "item_rear_escape",
+    "file": "rear_escape.png",
+    "object": "door",
+    "material": "iron",
+    "detail": "return"
+  },
+  {
+    "id": "release_frost",
+    "texture": "item_release_frost",
+    "file": "release_frost.png",
+    "object": "snowflake",
+    "material": "ice",
+    "detail": "wings"
+  },
+  {
+    "id": "fan_cannon",
+    "texture": "item_fan_cannon",
+    "file": "fan_cannon.png",
+    "object": "cannon",
+    "material": "olive",
+    "detail": "fan"
+  },
+  {
+    "id": "medic_receipt",
+    "texture": "item_medic_receipt",
+    "file": "medic_receipt.png",
+    "object": "receipt",
+    "material": "parchment",
+    "detail": "cross"
+  },
+  {
+    "id": "venom_choir",
+    "texture": "item_venom_choir",
+    "file": "venom_choir.png",
+    "object": "skull",
+    "material": "moss",
+    "detail": "snake"
+  },
+  {
+    "id": "sniper_patience",
+    "texture": "item_sniper_patience",
+    "file": "sniper_patience.png",
+    "object": "scope",
+    "material": "olive",
+    "detail": "clock"
+  },
+  {
+    "id": "pulse_rail",
+    "texture": "item_pulse_rail",
+    "file": "pulse_rail.png",
+    "object": "rail",
+    "material": "violet",
+    "detail": "lightning"
+  },
+  {
+    "id": "rear_mirror",
+    "texture": "item_rear_mirror",
+    "file": "rear_mirror.png",
+    "object": "mirror",
+    "material": "iron",
+    "detail": "return"
+  },
+  {
+    "id": "critical_momentum",
+    "texture": "item_critical_momentum",
+    "file": "critical_momentum.png",
+    "object": "wheel",
+    "material": "silver",
+    "detail": "crosshair"
+  },
+  {
+    "id": "release_mirror",
+    "texture": "item_release_mirror",
+    "file": "release_mirror.png",
+    "object": "mirror",
+    "material": "violet",
+    "detail": "split"
+  },
+  {
+    "id": "backfire_switch",
+    "texture": "item_backfire_switch",
+    "file": "backfire_switch.png",
+    "object": "switch",
+    "material": "coral",
+    "detail": "return"
+  },
+  {
+    "id": "collector_satellite",
+    "texture": "item_collector_satellite",
+    "file": "collector_satellite.png",
+    "object": "satellite",
+    "material": "copper",
+    "detail": "coin"
+  },
+  {
+    "id": "blast_brood",
+    "texture": "item_blast_brood",
+    "file": "blast_brood.png",
+    "object": "egg",
+    "material": "coral",
+    "detail": "fuse"
+  },
+  {
+    "id": "emergency_flare",
+    "texture": "item_emergency_flare",
+    "file": "emergency_flare.png",
+    "object": "flare",
+    "material": "coral",
+    "detail": "spark"
+  },
+  {
+    "id": "hurtling_glass",
+    "texture": "item_hurtling_glass",
+    "file": "hurtling_glass.png",
+    "object": "shards",
+    "material": "ice",
+    "detail": "wings"
+  },
+  {
+    "id": "capture_padding",
+    "texture": "item_capture_padding",
+    "file": "capture_padding.png",
+    "object": "cushion",
+    "material": "violet",
+    "detail": "magnet"
+  },
+  {
+    "id": "blast_surfer",
+    "texture": "item_blast_surfer",
+    "file": "blast_surfer.png",
+    "object": "board",
+    "material": "coral",
+    "detail": "fuse"
+  },
+  {
+    "id": "release_vacuum",
+    "texture": "item_release_vacuum",
+    "file": "release_vacuum.png",
+    "object": "vacuum",
+    "material": "iron",
+    "detail": "vortex"
+  },
+  {
+    "id": "satellite_kit",
+    "texture": "item_satellite_kit",
+    "file": "satellite_kit.png",
+    "object": "toolbox",
+    "material": "silver",
+    "detail": "satellite"
+  },
+  {
+    "id": "collector_drone",
+    "texture": "item_collector_drone",
+    "file": "collector_drone.png",
+    "object": "drone",
+    "material": "gold",
+    "detail": "pouch"
+  },
+  {
+    "id": "bouncing_nest",
+    "texture": "item_bouncing_nest",
+    "file": "bouncing_nest.png",
+    "object": "nest",
+    "material": "olive",
+    "detail": "spring"
+  },
+  {
+    "id": "pristine_needle",
+    "texture": "item_pristine_needle",
+    "file": "pristine_needle.png",
+    "object": "needle",
+    "material": "bone",
+    "detail": "halo"
+  },
+  {
+    "id": "death_spiral",
+    "texture": "item_death_spiral",
+    "file": "death_spiral.png",
+    "object": "spiral",
+    "material": "bone",
+    "detail": "skull"
+  },
+  {
+    "id": "release_shelter",
+    "texture": "item_release_shelter",
+    "file": "release_shelter.png",
+    "object": "umbrella",
+    "material": "violet",
+    "detail": "wings"
+  },
+  {
+    "id": "drone_towline",
+    "texture": "item_drone_towline",
+    "file": "drone_towline.png",
+    "object": "hook",
+    "material": "silver",
+    "detail": "drone"
+  },
+  {
+    "id": "release_fortune",
+    "texture": "item_release_fortune",
+    "file": "release_fortune.png",
+    "object": "purse",
+    "material": "gold",
+    "detail": "wings"
+  },
+  {
+    "id": "mine_kit",
+    "texture": "item_mine_kit",
+    "file": "mine_kit.png",
+    "object": "toolbox",
+    "material": "olive",
+    "detail": "bomb"
+  },
+  {
+    "id": "collector_magnet",
+    "texture": "item_collector_magnet",
+    "file": "collector_magnet.png",
+    "object": "magnet",
+    "material": "coral",
+    "detail": "coins"
+  },
+  {
+    "id": "critical_familiar",
+    "texture": "item_critical_familiar",
+    "file": "critical_familiar.png",
+    "object": "cat",
+    "material": "violet",
+    "detail": "crosshair"
+  },
+  {
+    "id": "debt_collector",
+    "texture": "item_debt_collector",
+    "file": "debt_collector.png",
+    "object": "purse",
+    "material": "leather",
+    "detail": "fangs"
+  },
+  {
+    "id": "critical_fork",
+    "texture": "item_critical_fork",
+    "file": "critical_fork.png",
+    "object": "fork",
+    "material": "silver",
+    "detail": "crosshair"
+  },
+  {
+    "id": "medic_drone",
+    "texture": "item_medic_drone",
+    "file": "medic_drone.png",
+    "object": "drone",
+    "material": "bone",
+    "detail": "cross"
+  },
+  {
+    "id": "release_slip",
+    "texture": "item_release_slip",
+    "file": "release_slip.png",
+    "object": "skate",
+    "material": "ice",
+    "detail": "wings"
+  },
+  {
+    "id": "kill_capacitor",
+    "texture": "item_kill_capacitor",
+    "file": "kill_capacitor.png",
+    "object": "capacitor",
+    "material": "iron",
+    "detail": "skull"
+  },
+  {
+    "id": "sentry_kit",
+    "texture": "item_sentry_kit",
+    "file": "sentry_kit.png",
+    "object": "toolbox",
+    "material": "iron",
+    "detail": "turret"
+  },
+  {
+    "id": "surplus_furnace",
+    "texture": "item_surplus_furnace",
+    "file": "surplus_furnace.png",
+    "object": "furnace",
+    "material": "gold",
+    "detail": "coins"
+  },
+  {
+    "id": "pulse_parasite",
+    "texture": "item_pulse_parasite",
+    "file": "pulse_parasite.png",
+    "object": "leech",
+    "material": "flesh",
+    "detail": "ring"
+  },
+  {
+    "id": "golden_verdict",
+    "texture": "item_golden_verdict",
+    "file": "golden_verdict.png",
+    "object": "gavel",
+    "material": "gold",
+    "detail": "lightning"
+  },
+  {
+    "id": "ricochet_bore",
+    "texture": "item_ricochet_bore",
+    "file": "ricochet_bore.png",
+    "object": "drill",
+    "material": "copper",
+    "detail": "spring"
+  },
+  {
+    "id": "blast_curtain",
+    "texture": "item_blast_curtain",
+    "file": "blast_curtain.png",
+    "object": "curtain",
+    "material": "leather",
+    "detail": "fuse"
+  },
+  {
+    "id": "pain_capacitor",
+    "texture": "item_pain_capacitor",
+    "file": "pain_capacitor.png",
+    "object": "capacitor",
+    "material": "coral",
+    "detail": "thorns"
+  },
+  {
+    "id": "companion_kit",
+    "texture": "item_companion_kit",
+    "file": "companion_kit.png",
+    "object": "toolbox",
+    "material": "violet",
+    "detail": "drone"
+  },
+  {
+    "id": "compassion_engine",
+    "texture": "item_compassion_engine",
+    "file": "compassion_engine.png",
+    "object": "engine",
+    "material": "bone",
+    "detail": "heart"
+  },
+  {
+    "id": "bell_splitter",
+    "texture": "item_bell_splitter",
+    "file": "bell_splitter.png",
+    "object": "axe",
+    "material": "silver",
+    "detail": "bell"
+  },
+  {
+    "id": "ricochet_lens",
+    "texture": "item_ricochet_lens",
+    "file": "ricochet_lens.png",
+    "object": "lens",
+    "material": "gold",
+    "detail": "arrow"
+  },
+  {
+    "id": "critical_shelter",
+    "texture": "item_critical_shelter",
+    "file": "critical_shelter.png",
+    "object": "tent",
+    "material": "silver",
+    "detail": "crosshair"
+  },
+  {
+    "id": "critical_capacitor",
+    "texture": "item_critical_capacitor",
+    "file": "critical_capacitor.png",
+    "object": "capacitor",
+    "material": "silver",
+    "detail": "crosshair"
+  },
+  {
+    "id": "time_brake",
+    "texture": "item_time_brake",
+    "file": "time_brake.png",
+    "object": "brake",
+    "material": "silver",
+    "detail": "clock"
+  },
+  {
+    "id": "empty_orbit",
+    "texture": "item_empty_orbit",
+    "file": "empty_orbit.png",
+    "object": "planet",
+    "material": "iron",
+    "detail": "hole"
+  },
+  {
+    "id": "duelist_brand",
+    "texture": "item_duelist_brand",
+    "file": "duelist_brand.png",
+    "object": "brand",
+    "material": "copper",
+    "detail": "duel"
+  },
+  {
+    "id": "ricochet_bloom",
+    "texture": "item_ricochet_bloom",
+    "file": "ricochet_bloom.png",
+    "object": "flower",
+    "material": "violet",
+    "detail": "spring"
+  },
+  {
+    "id": "rime_perimeter",
+    "texture": "item_rime_perimeter",
+    "file": "rime_perimeter.png",
+    "object": "fence",
+    "material": "ice",
+    "detail": "icicles"
+  },
+  {
+    "id": "pickup_capacitor",
+    "texture": "item_pickup_capacitor",
+    "file": "pickup_capacitor.png",
+    "object": "capacitor",
+    "material": "gold",
+    "detail": "coin"
+  },
+  {
+    "id": "duel_challenge",
+    "texture": "item_duel_challenge",
+    "file": "duel_challenge.png",
+    "object": "glove",
+    "material": "coral",
+    "detail": "duel"
+  },
+  {
+    "id": "royal_nest",
+    "texture": "item_royal_nest",
+    "file": "royal_nest.png",
+    "object": "nest",
+    "material": "gold",
+    "detail": "crown"
+  },
+  {
+    "id": "crowd_verdict",
+    "texture": "item_crowd_verdict",
+    "file": "crowd_verdict.png",
+    "object": "gavel",
+    "material": "iron",
+    "detail": "crowd"
+  },
+  {
+    "id": "siphon_satellites",
+    "texture": "item_siphon_satellites",
+    "file": "siphon_satellites.png",
+    "object": "satellite",
+    "material": "violet",
+    "detail": "orbit"
+  },
+  {
+    "id": "bramble_skin",
+    "texture": "item_bramble_skin",
+    "file": "bramble_skin.png",
+    "object": "hide",
+    "material": "moss",
+    "detail": "thorns"
+  },
+  {
+    "id": "idle_capacitor",
+    "texture": "item_idle_capacitor",
+    "file": "idle_capacitor.png",
+    "object": "capacitor",
+    "material": "ice",
+    "detail": "sleep"
+  },
+  {
+    "id": "crowd_lantern",
+    "texture": "item_crowd_lantern",
+    "file": "crowd_lantern.png",
+    "object": "lantern",
+    "material": "gold",
+    "detail": "crowd"
+  },
+  {
+    "id": "wounded_moon",
+    "texture": "item_wounded_moon",
+    "file": "wounded_moon.png",
+    "object": "moon",
+    "material": "coral",
+    "detail": "bandage"
+  },
+  {
+    "id": "ambush_knife",
+    "texture": "item_ambush_knife",
+    "file": "ambush_knife.png",
+    "object": "knife",
+    "material": "iron",
+    "detail": "cloak"
+  },
+  {
+    "id": "capture_shards",
+    "texture": "item_capture_shards",
+    "file": "capture_shards.png",
+    "object": "jar",
+    "material": "ice",
+    "detail": "shards"
+  },
+  {
+    "id": "impact_cushion",
+    "texture": "item_impact_cushion",
+    "file": "impact_cushion.png",
+    "object": "cushion",
+    "material": "coral",
+    "detail": "spring"
+  },
+  {
+    "id": "last_resort",
+    "texture": "item_last_resort",
+    "file": "last_resort.png",
+    "object": "bomb",
+    "material": "coral",
+    "detail": "heart"
+  },
+  {
+    "id": "lonesome_furnace",
+    "texture": "item_lonesome_furnace",
+    "file": "lonesome_furnace.png",
+    "object": "furnace",
+    "material": "iron",
+    "detail": "candle"
+  },
+  {
+    "id": "first_salvo",
+    "texture": "item_first_salvo",
+    "file": "first_salvo.png",
+    "object": "triplebarrel",
+    "material": "olive",
+    "detail": "flag"
+  },
+  {
+    "id": "blast_fragments",
+    "texture": "item_blast_fragments",
+    "file": "blast_fragments.png",
+    "object": "shards",
+    "material": "coral",
+    "detail": "fuse"
+  },
+  {
+    "id": "bolt_parasol",
+    "texture": "item_bolt_parasol",
+    "file": "bolt_parasol.png",
+    "object": "umbrella",
+    "material": "gold",
+    "detail": "lightning"
+  },
+  {
+    "id": "royal_medic",
+    "texture": "item_royal_medic",
+    "file": "royal_medic.png",
+    "object": "medkit",
+    "material": "gold",
+    "detail": "crown"
+  },
+  {
+    "id": "crowded_hive",
+    "texture": "item_crowded_hive",
+    "file": "crowded_hive.png",
+    "object": "hive",
+    "material": "moss",
+    "detail": "crowd"
+  },
+  {
+    "id": "pulse_igniter",
+    "texture": "item_pulse_igniter",
+    "file": "pulse_igniter.png",
+    "object": "lighter",
+    "material": "violet",
+    "detail": "flame"
+  },
+  {
+    "id": "status_satellite",
+    "texture": "item_status_satellite",
+    "file": "status_satellite.png",
+    "object": "satellite",
+    "material": "moss",
+    "detail": "venom"
+  },
+  {
+    "id": "running_mirror",
+    "texture": "item_running_mirror",
+    "file": "running_mirror.png",
+    "object": "mirror",
+    "material": "silver",
+    "detail": "feet"
+  },
+  {
+    "id": "empty_purse",
+    "texture": "item_empty_purse",
+    "file": "empty_purse.png",
+    "object": "purse",
+    "material": "parchment",
+    "detail": "hole"
+  },
+  {
+    "id": "backwards_saint",
+    "texture": "item_backwards_saint",
+    "file": "backwards_saint.png",
+    "object": "statue",
+    "material": "bone",
+    "detail": "return"
+  },
+  {
+    "id": "captured_wrath",
+    "texture": "item_captured_wrath",
+    "file": "captured_wrath.png",
+    "object": "jar",
+    "material": "coral",
+    "detail": "fist"
+  },
+  {
+    "id": "drone_escort",
+    "texture": "item_drone_escort",
+    "file": "drone_escort.png",
+    "object": "drone",
+    "material": "silver",
+    "detail": "wings"
+  },
+  {
+    "id": "emergency_brake",
+    "texture": "item_emergency_brake",
+    "file": "emergency_brake.png",
+    "object": "brake",
+    "material": "coral",
+    "detail": "spark"
+  },
+  {
+    "id": "maw_tether",
+    "texture": "item_maw_tether",
+    "file": "maw_tether.png",
+    "object": "chain",
+    "material": "iron",
+    "detail": "teeth"
+  },
+  {
+    "id": "critical_gravity",
+    "texture": "item_critical_gravity",
+    "file": "critical_gravity.png",
+    "object": "blackhole",
+    "material": "violet",
+    "detail": "crosshair"
+  },
+  {
+    "id": "release_cannon",
+    "texture": "item_release_cannon",
+    "file": "release_cannon.png",
+    "object": "cannon",
+    "material": "copper",
+    "detail": "wings"
+  },
+  {
+    "id": "collector_fan",
+    "texture": "item_collector_fan",
+    "file": "collector_fan.png",
+    "object": "fan",
+    "material": "copper",
+    "detail": "magnet"
+  },
+  {
+    "id": "second_breath",
+    "texture": "item_second_breath",
+    "file": "second_breath.png",
+    "object": "lungs",
+    "material": "coral",
+    "detail": "halo"
+  },
+  {
+    "id": "cinder_rite",
+    "texture": "item_cinder_rite",
+    "file": "cinder_rite.png",
+    "object": "candle",
+    "material": "copper",
+    "detail": "pentagram"
+  },
+  {
+    "id": "explosion_mirror",
+    "texture": "item_explosion_mirror",
+    "file": "explosion_mirror.png",
+    "object": "mirror",
+    "material": "copper",
+    "detail": "fuse"
+  },
+  {
+    "id": "critical_mass",
+    "texture": "item_critical_mass",
+    "file": "critical_mass.png",
+    "object": "atom",
+    "material": "coral",
+    "detail": "fuse"
+  },
+  {
+    "id": "wounded_return",
+    "texture": "item_wounded_return",
+    "file": "wounded_return.png",
+    "object": "boomerang",
+    "material": "bone",
+    "detail": "bandage"
+  },
+  {
+    "id": "siphon_triage",
+    "texture": "item_siphon_triage",
+    "file": "siphon_triage.png",
+    "object": "medkit",
+    "material": "violet",
+    "detail": "ring"
+  },
+  {
+    "id": "frozen_feast",
+    "texture": "item_frozen_feast",
+    "file": "frozen_feast.png",
+    "object": "plate",
+    "material": "ice",
+    "detail": "fangs"
+  },
+  {
+    "id": "siphon_chrysalis",
+    "texture": "item_siphon_chrysalis",
+    "file": "siphon_chrysalis.png",
+    "object": "cocoon",
+    "material": "violet",
+    "detail": "ring"
+  },
+  {
+    "id": "critical_venom",
+    "texture": "item_critical_venom",
+    "file": "critical_venom.png",
+    "object": "syringe",
+    "material": "moss",
+    "detail": "crosshair"
+  },
+  {
+    "id": "sixth_chamber",
+    "texture": "item_sixth_chamber",
+    "file": "sixth_chamber.png",
+    "object": "cylinder",
+    "material": "iron",
+    "detail": "spark"
+  },
+  {
+    "id": "critical_winter",
+    "texture": "item_critical_winter",
+    "file": "critical_winter.png",
+    "object": "crystal",
+    "material": "ice",
+    "detail": "crosshair"
+  },
+  {
+    "id": "aftershock_wire",
+    "texture": "item_aftershock_wire",
+    "file": "aftershock_wire.png",
+    "object": "wire",
+    "material": "copper",
+    "detail": "lightning"
+  },
+  {
+    "id": "fallout_seed",
+    "texture": "item_fallout_seed",
+    "file": "fallout_seed.png",
+    "object": "seed",
+    "material": "moss",
+    "detail": "radiation"
+  },
+  {
+    "id": "incendiary_dust",
+    "texture": "item_incendiary_dust",
+    "file": "incendiary_dust.png",
+    "object": "pouch",
+    "material": "leather",
+    "detail": "flame"
+  },
+  {
+    "id": "thermal_shock",
+    "texture": "item_thermal_shock",
+    "file": "thermal_shock.png",
+    "object": "thermometer",
+    "material": "ice",
+    "detail": "flame"
+  },
+  {
+    "id": "fever_pitch",
+    "texture": "item_fever_pitch",
+    "file": "fever_pitch.png",
+    "object": "tuningfork",
+    "material": "coral",
+    "detail": "thermometer"
+  },
+  {
+    "id": "contagion_bell",
+    "texture": "item_contagion_bell",
+    "file": "contagion_bell.png",
+    "object": "bell",
+    "material": "moss",
+    "detail": "flies"
+  },
+  {
+    "id": "hunting_choir",
+    "texture": "item_hunting_choir",
+    "file": "hunting_choir.png",
+    "object": "whistle",
+    "material": "bone",
+    "detail": "eye"
+  },
+  {
+    "id": "rally_cannon",
+    "texture": "item_rally_cannon",
+    "file": "rally_cannon.png",
+    "object": "cannon",
+    "material": "iron",
+    "detail": "flag"
+  },
+  {
+    "id": "bank_shot",
+    "texture": "item_bank_shot",
+    "file": "bank_shot.png",
+    "object": "marble",
+    "material": "silver",
+    "detail": "arrow"
+  },
+  {
+    "id": "cinder_bank",
+    "texture": "item_cinder_bank",
+    "file": "cinder_bank.png",
+    "object": "brick",
+    "material": "copper",
+    "detail": "flame"
+  },
+  {
+    "id": "glimmer_grenade",
+    "texture": "item_glimmer_grenade",
+    "file": "glimmer_grenade.png",
+    "object": "grenade",
+    "material": "gold",
+    "detail": "crystal"
+  },
+  {
+    "id": "pocket_executioner",
+    "texture": "item_pocket_executioner",
+    "file": "pocket_executioner.png",
+    "object": "guillotine",
+    "material": "leather",
+    "detail": "blood"
+  },
+  {
+    "id": "parting_gift",
+    "texture": "item_parting_gift",
+    "file": "parting_gift.png",
+    "object": "gift",
+    "material": "violet",
+    "detail": "skull"
+  },
+  {
+    "id": "bleeding_sun",
+    "texture": "item_bleeding_sun",
+    "file": "bleeding_sun.png",
+    "object": "sun",
+    "material": "gold",
+    "detail": "blood"
+  },
+  {
+    "id": "dead_calm",
+    "texture": "item_dead_calm",
+    "file": "dead_calm.png",
+    "object": "hourglass",
+    "material": "iron",
+    "detail": "skull"
+  },
+  {
+    "id": "orbital_tax",
+    "texture": "item_orbital_tax",
+    "file": "orbital_tax.png",
+    "object": "coin",
+    "material": "copper",
+    "detail": "orbit"
+  },
+  {
+    "id": "mercy_denied",
+    "texture": "item_mercy_denied",
+    "file": "mercy_denied.png",
+    "object": "scissors",
+    "material": "silver",
+    "detail": "heart"
+  }
+]
